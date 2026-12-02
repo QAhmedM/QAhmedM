@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Muminović
 
-**Senior QA Engineer** | Manual, API and mobile testing on real devices
+**Senior QA Engineer** | Web and mobile testing on real devices: manual, API and automated
 
 I find the problems your users would find, before they do, and report them so developers can fix them without asking questions. 5+ years in QA, 100% Job Success on Upwork, founder of ProTest Consulting in Sarajevo.
 
@@ -24,7 +24,7 @@ I find the problems your users would find, before they do, and report them so de
 - **Risk first:** payments, bookings and sign-up are tested before anything cosmetic
 - **Reports that need no follow-up:** steps, expected and actual result, severity and a screenshot or recording
 - **Beyond the screen:** API checks with Postman and Swagger, database checks with DBeaver
-- **Automation where it pays off:** Playwright with TypeScript, running in CI
+- **Automation where it pays off:** Playwright with TypeScript and Postman with Newman, running in CI
 - **Tools:** Jira with Xray, TestRail, Figma, BrowserStack, Sauce Labs
 
 ## Real devices
