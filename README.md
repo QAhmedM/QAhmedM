@@ -38,6 +38,7 @@ I find the problems your users would find, before they do, and report them so de
 
 - [**manual-qa-samples**](https://github.com/QAhmedM/manual-qa-samples): a full manual test run of a booking website, with test plan, test cases, 12 bug reports with evidence and a release recommendation
 - [**playwright-qa-portfolio**](https://github.com/QAhmedM/playwright-qa-portfolio): UI and API test automation with Playwright and TypeScript, running on desktop and mobile browsers in GitHub Actions
+- [**postman-api-tests**](https://github.com/QAhmedM/postman-api-tests): a Postman collection with 17 API requests, schema validation and five documented API defects, run with Newman in GitHub Actions
 
 ## Contact
 
