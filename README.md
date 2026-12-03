@@ -2,7 +2,7 @@
 
 **Senior QA Engineer** | Web and mobile testing on real devices: manual, API and automated
 
-I find the problems your users would find, before they do, and report them so developers can fix them without asking questions. 5+ years in QA, 100% Job Success on Upwork, founder of ProTest Consulting in Sarajevo.
+I find the problems your users would find, before they do, and report them so developers can fix them without asking questions. 5+ years in QA and 100% Job Success on Upwork.
 
 ## What I test
 
